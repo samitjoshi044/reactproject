@@ -1,5 +1,4 @@
 import { useEffect, useState } from "react";
-import { Link } from "react-router-dom";
 import Loadrer from "../utiliy/Loadrer";
 
 
@@ -17,21 +16,6 @@ export const Category = () => {
         } 
         fetchCategories()
      }, [])
-
-
-     const [category, setCategory] = useState([])
-
-
-     useEffect(()=>{
-        const fetchCategorie = async() => {
-        const response = await fetch(`https://fakestoreapi.com/products/category/${category}`)
-        const categoryDate = await response.json()
-        console.log(categoryDate)
-        setCategory(categoryDate)
-       } 
-       fetchCategorie();
-     },[])
-
 
  if (categories.length === 0) return <Loadrer />
     return (
@@ -61,5 +45,4 @@ export const Category = () => {
       </div>
     );
   };
-
 
