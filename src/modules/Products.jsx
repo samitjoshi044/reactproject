@@ -6,7 +6,7 @@ const Products = () => {
 
      useEffect(()=>{
         const fetchCategories = async() => {
-            const response = await fetch(`https://fakestoreapi.com/products/category/${categories}`)
+            const response = await fetch('https://fakestoreapi.com/products')
             const date = await response.json()
             console.log(date)
             setCategories(date)

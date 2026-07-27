@@ -38,7 +38,7 @@ const FeatureCart = () => {
                   Blue bottle crucifix vinyl post-ironic four dollar toast vegan
                   taxidermy. Gastropub indxgo juice poutine.
                 </p>
-                <a className="mt-3 text-yellow-500 inline-flex items-center">
+                <a href="/About" className="mt-3 text-yellow-500 inline-flex items-center">
                   Learn More
                   <svg
                     fill="none"
@@ -81,7 +81,7 @@ const FeatureCart = () => {
                   Blue bottle crucifix vinyl post-ironic four dollar toast vegan
                   taxidermy. Gastropub indxgo juice poutine.
                 </p>
-                <a className="mt-3 text-yellow-500 inline-flex items-center">
+                <a href="/About" className="mt-3 text-yellow-500 inline-flex items-center">
                   Learn More
                   <svg
                     fill="none"
@@ -125,7 +125,7 @@ const FeatureCart = () => {
                   Blue bottle crucifix vinyl post-ironic four dollar toast vegan
                   taxidermy. Gastropub indxgo juice poutine.
                 </p>
-                <a className="mt-3 text-yellow-500 inline-flex items-center">
+                <a href="/About" className="mt-3 text-yellow-500 inline-flex items-center">
                   Learn More
                   <svg
                     fill="none"
